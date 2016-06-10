@@ -1,4 +1,4 @@
-![PhysioADAPT Logo](https://bitbucket.org/Teresa_P/physioadapt/wiki/Images/PhysioADAPT_Logo.png)   
+[[Images/PhysioADAPT_Logo.png]]   
   
 
 Welcome to **PhysioADAPT Code Repository** Wiki.
@@ -15,7 +15,7 @@ The five groups are directories which contain all the related assets and scripts
 
 # CONNECTOR
   
-![Connector Module](https://bitbucket.org/Teresa_P/physioadapt/wiki/Images/Connector.png)   
+[[Images/Connector.png]]   
   
 
 This module is responsible for establishing the connection with **PhysioSENSE** and with **PhysioWOz**. The connection is done through [User Datagram Protocol (UDP)](https://en.wikipedia.org/wiki/User_Datagram_Protocol) and comprises two main scripts:
@@ -62,7 +62,7 @@ The UDP prefab is a Unity empty game object with the two UDP scripts attached. T
   
 # MANAGER  
   
-![Manager Module](https://bitbucket.org/Teresa_P/physioadapt/wiki/Images/Manager.png)   
+[[Images/Manager.png]]   
   
 The **Manager** module contains the main interface that displays the multiple options available and the DataManager.cs script wich is responsible to parse the incoming messages and instantiate/update the different vatiables. The main interface is controlled by the UINavigation.cs script that leads the user through the different screens to enable the interaction with **PhysioADAPT**. The textures used in the interface elements can be found in the UITextures folder.
   

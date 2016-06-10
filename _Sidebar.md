@@ -1,1 +1,0 @@
-[[Images/PhysioVR_Logo.png]]

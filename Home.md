@@ -1,5 +1,4 @@
-![PhysioVR Logo](https://bitbucket.org/Teresa_P/physioadapt/wiki/Images/PhysioVR_Logo.png) 
-  
+[[Images/PhysioVR_Logo.png]]
   
 
 **WELCOME!**  
@@ -19,7 +18,7 @@ The following diagram represents an overview of the data flow and the modular ar
   
    
  
-![PhysioVR Modular view](https://bitbucket.org/Teresa_P/physioadapt/wiki/Images/PhysioVR_modules.jpg) 
+[[Images/PhysioVR_modules.jpg]]   
   
 
   

@@ -28,7 +28,7 @@ The following diagram represents an overview of the data flow and the modular ar
 
 # PhysioWOz
 
-[**PhysioWOz**](https://github.com/PhysioTools/PhysioVR/wiki/PhysioWOz) is built in parallel with **PhysioADAPT** and is also an Open-source project that can be found [here](https://bitbucket.org/Teresa_P/physiowoz). This project is also built in Unity 3D Game Engine.  
+[**PhysioWOz**](https://github.com/PhysioTools/PhysioVR/wiki/PhysioWOz) is built in parallel with **PhysioADAPT**. This project is also built in Unity 3D Game Engine.  
 The **PhysioWOz** contains three main modules, the **Connector**, the **Data Exporter** and the **Manager**. Their responsabilities are very similar as the ones found in **PhysioADAPT**.  
 Updatable variables are instantiated as interface elements which enables manual editing of environment variables. 
 

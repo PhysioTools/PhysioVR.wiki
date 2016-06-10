@@ -9,7 +9,6 @@ The **PhysioADAPT** project is based on the **PhysioVR* architecture and is stru
 
 The five groups are directories which contain all the related assets and scripts organized in subdirectories.  
 
-[TOC]  
   
   
 

@@ -11,7 +11,6 @@ The **PhysioVR Open-Source** project aims to facilitate the development of multi
 *---*  
  
 
-[TOC]
 # SYSTEM MODULAR ARCHITECTURE OVERVIEW
   
 The following diagram represents an overview of the data flow and the modular architecture of the system. There is a more detailed explanation of each module on each related section.  
@@ -25,11 +24,11 @@ The following diagram represents an overview of the data flow and the modular ar
   
 # PhysioADAPT  
   
-[**PhysioADAPT**](https://bitbucket.org/Teresa_P/physioadapt/wiki/PhysioADAPT) is responsible to receive streaming data from PhysioSENSE and PhysioWOZ and process it to enable environment adaptation to better suit user needs.
+[**PhysioADAPT**](https://github.com/PhysioTools/PhysioVR/wiki/PhysioADAPT) is responsible to receive streaming data from PhysioSENSE and PhysioWOZ and process it to enable environment adaptation to better suit user needs.
 
 # PhysioWOz
 
-[**PhysioWOz**](https://bitbucket.org/Teresa_P/physioadapt/wiki/PhysioWOz) is built in parallel with **PhysioADAPT** and is also an Open-source project that can be found [here](https://bitbucket.org/Teresa_P/physiowoz). This project is also built in Unity 3D Game Engine.  
+[**PhysioWOz**](https://github.com/PhysioTools/PhysioVR/wiki/PhysioWOz) is built in parallel with **PhysioADAPT** and is also an Open-source project that can be found [here](https://bitbucket.org/Teresa_P/physiowoz). This project is also built in Unity 3D Game Engine.  
 The **PhysioWOz** contains three main modules, the **Connector**, the **Data Exporter** and the **Manager**. Their responsabilities are very similar as the ones found in **PhysioADAPT**.  
 Updatable variables are instantiated as interface elements which enables manual editing of environment variables. 
 

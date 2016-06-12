@@ -5,7 +5,7 @@ Welcome to **PhysioADAPT Module** Wiki page.
   
 In the root directory there are three folders: *Assets*, *Library* and *ProjectSettings*. Those are native Unity folders that can be found by default in any Unity 3D project.  
 
-The **PhysioADAPT** project is based on the **PhysioVR* architecture and is structured into seven main groups that can be found inside the *Assets* folder.
+The **PhysioADAPT** project is based on the **PhysioVR** architecture and is structured into seven main groups that can be found inside the *Assets* folder.
 
 The seven groups are directories which contain all the related assets and scripts organized in subdirectories.  
 

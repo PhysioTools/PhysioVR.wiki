@@ -71,6 +71,8 @@ The PhysioADAPT UI is comprised by 5 screens which can be edited according to th
 
 # ADAPTER
   
+[[Images/PhysioAdapter.png]] 
+
 This module is responsible for receiving and processing the sensors data, and changing environment parameters accordingly.  
 Sensors data can vary depending of the hardware being used to get physiological data from sensors, so this module uses *Sensor* classes that are instantiated at the moment of reception. More information about sensors data protocol can be found in the **Connector** topic.  
   

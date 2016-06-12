@@ -1,7 +1,7 @@
 [[Images/PhysioADAPT_Logo.png]]   
   
 
-Welcome to **PhysioADAPT Code Repository** Wiki.
+Welcome to **PhysioADAPT Module** Wiki page.
   
 In the root directory there are three folders: *Assets*, *Library* and *ProjectSettings*. Those are native Unity folders that can be found by default in any Unity 3D project.  
 

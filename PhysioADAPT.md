@@ -7,11 +7,23 @@ In the root directory there are three folders: *Assets*, *Library* and *ProjectS
 
 The **PhysioADAPT** project is based on the **PhysioVR* architecture and is structured into seven main groups that can be found inside the *Assets* folder.
 
-The five groups are directories which contain all the related assets and scripts organized in subdirectories.  
+The seven groups are directories which contain all the related assets and scripts organized in subdirectories.  
 
+1. <a href="#CONNECTOR">CONNECTOR</a>
+1. <a href="#MANAGER">MANAGER</a>
+1. <a href="#ADAPTER">ADAPTER</a>
+1. <a href="#VR">VR</a>
+1. <a href="#ENVIRONMENTS">ENVIRONMENTS</a>
+1. <a href="#DATA">DATA EXPORTER</a>
+1. <a href="#PLUGINS">PLUGINS</a>
   
   
+**Data Flow Diagram of the PhysioADAPT Module:**  
+  
+[[Images/PhysioAdapt_Data_flow_Diagram.png]]  
+  
 
+<a name="CONNECTOR" />
 # CONNECTOR
   
 [[Images/Connector.png]]   
@@ -59,6 +71,7 @@ While the updatable are the ones that can depend on the support. For example, if
   
 The UDP prefab is a Unity empty game object with the two UDP scripts attached. This object will allow to be instantiated and be always present in the game to keep the UDP connection.
   
+<a name="MANAGER" />
 # MANAGER  
   
 [[Images/Manager.png]]   
@@ -69,6 +82,7 @@ The PhysioADAPT UI is comprised by 5 screens which can be edited according to th
   
 ![UI Screens](https://bitbucket.org/Teresa_P/physioadapt/wiki/Images/UI_screens.png)  
 
+<a name="ADAPTER" />
 # ADAPTER
   
 [[Images/Adapter.png]] 
@@ -76,12 +90,13 @@ The PhysioADAPT UI is comprised by 5 screens which can be edited according to th
 This module is responsible for receiving and processing the sensors data, and changing environment parameters accordingly.  
 Sensors data can vary depending of the hardware being used to get physiological data from sensors, so this module uses *Sensor* classes that are instantiated at the moment of reception. More information about sensors data protocol can be found in the **Connector** topic.  
   
-
+<a name="VR" />
 # VR  
   
 This directory is the home for the different VR SDK's which enable environments to be experienced with a virtual reality headset such as [Google Cardboard](https://www.google.com/get/cardboard/). At the moment of release this framework was implemented with the [Google Cardboard SDK](https://developers.google.com/cardboard/unity/download#cardboard_sdk_for_unity_and_demo). Inside the Cardboard directory is also possible to find a [DemoScene](https://developers.google.com/cardboard/android/get-started#treasure_hunt_sample_app) which can be very useful as a starting point or for testing purposes.  
   
  
+<a name="ENVIRONMENTS" />
 # ENVIRONMENTS  
   
 [[Images/Environments.png]]   
@@ -91,7 +106,7 @@ It's not known exactly how many environments **PhysioVR** can support in the sam
   
 Each environment is responsible to return and receive the correspondant updatable and readOnly variables using the same default methods that can be found in the provided environment example.  
   
-
+<a name="DATA" />
 # DATA EXPORTER
   
 [[Images/DataExporter.png]]  
@@ -101,6 +116,7 @@ The **Data Exporter** is an optional module that can be found in both **PhysioVR
 An external database stored in the cloud provided with a dashboard for data analysis will be a great add-on to this project in the future.
 
   
+<a name="PLUGINS" />
 # PLUGINS  
   
 This is a Unity 3D special folder reserved for [plugins](http://docs.unity3d.com/Manual/Plugins.html). It is being used so far for the Google Cardboard SDK plugin.  

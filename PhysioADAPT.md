@@ -82,7 +82,7 @@ This directory is the home for the different VR SDK's which enable environments 
  
 # ENVIRONMENTS  
   
-[[Images/Environment.png]]   
+[[Images/Environments.png]]   
   
 In this directory are stored the different environments developped by the community. The *EmoCat* is the first environment that can serve as an example for future contributions. All the assets and scripts related to the environment are stored inside the environment folder. A readme file is included inside the folder for instructions and guidelines of usage and development.  
 It's not known exactly how many environments **PhysioVR** can support in the same application. Since this is a mobile platform it is recommended that the build includes only one environment due to memory reasons. But the possibility to include and select from multiple environments is implemented and documented in the project. See the readme file included in the **Environments** folder for more information.  

@@ -92,6 +92,8 @@ Each environment is responsible to return and receive the correspondant updatabl
 
 # DATA EXPORTER
   
+[[Images/DataExporter.png]]  
+  
 The **Data Exporter** is an optional module that can be found in both **PhysioVR** and **PhysioWOz**. The responsibility of this module is to receive all the available variables and their correspondant values and then store them in an external [CSV file](https://en.wikipedia.org/wiki/Comma-separated_values).  
   
 An external database stored in the cloud provided with a dashboard for data analysis will be a great add-on to this project in the future.

@@ -34,4 +34,4 @@ Updatable variables are instantiated as interface elements which enables manual 
 
 # PhysioSENSE
 
-Link to [**PhysioSENSE**](https://bitbucket.org/Harry_Vasanth/physiosense/wiki/Home) page.
+Link to [**PhysioSENSE**](https://github.com/PhysioTools/PhysioVR/wiki/PhysioSense) page.

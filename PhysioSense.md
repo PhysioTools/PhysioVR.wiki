@@ -10,10 +10,6 @@ The **PhysioSense** project is a part of the **PhysioVR** framework and it enabl
 
 
 
-# **Contents**
-
-[TOC]  
-
 # **Overview**
   **PhysioSense** consists of two applications, a mobile application for a smartphone, and a wearable application for an android wear compatible device, such as a smartwatch. Moreover it accommodates various physiological sensors in order facilitate the **PhysioVR** framework.
 
